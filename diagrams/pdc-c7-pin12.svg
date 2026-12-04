@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="Колодка C7 со стороны контактов: 42 гнезда в четыре ряда. Выделены 12 (K619, управление K15), 13 (F923, BSM и камера), 16 (масса K16), 21 (питание вентилятора), а также контакты дворников 18, 31, 37 как индикатор того, что колодка на месте." font-family="Arial,sans-serif"><style>text { font-family: 'IBM Plex Sans Condensed','Arial Narrow',Arial,sans-serif; fill: #1d2328; font-size: 12.5px; } .ts { font-size: 11px; fill: #5d6770; } .tb { font-weight: 700; font-size: 14px; } .tc { font-family: 'IBM Plex Mono',Menlo,monospace; font-size: 11px; } .mid { text-anchor: middle; } .end { text-anchor: end; } .t-dead { fill: #c62828; } .t-ok { fill: #2e7d32; } .t-sus { fill: #b86e00; } .t-conn { fill: #3f8f5a; } .shell { fill: #e0ede5; stroke: #3f8f5a; stroke-width: 2.4; } .cav { fill: #ffffff; stroke: #1d2328; stroke-width: 1.3; } .cav-none { fill: none; stroke: #5d6770; stroke-width: 1; stroke-dasharray: 3 3; } .cav-key { fill: #f5d8d8; stroke: #c62828; stroke-width: 2.6; } .cav-ctl { fill: #efdfc7; stroke: #b86e00; stroke-width: 2.6; } .cav-gnd { fill: #dfe0e1; stroke: #1d2328; stroke-width: 2; } .cav-work { fill: #deeade; stroke: #2e7d32; stroke-width: 2; } .cav-side { fill: #e4ecfa; stroke: #1f62d6; stroke-width: 1.6; } .pn { font-weight: 700; font-size: 12px; text-anchor: middle; } .pc { font-family: 'IBM Plex Mono',Menlo,monospace; font-size: 9.5px; text-anchor: middle; fill: #5d6770; } .cav-none + .pn { fill: #5d6770; font-weight: 400; } .pdc { fill: #f3f4f1; stroke: #5d6770; stroke-width: 1.5; stroke-dasharray: 7 5; } .box { fill: #ffffff; stroke: #1d2328; stroke-width: 1.4; } .box-dead { fill: #ffffff; stroke: #c62828; stroke-width: 2.4; } .box-ok { fill: #ffffff; stroke: #2e7d32; stroke-width: 2; } .relay-sus { fill: #f5ebdb; stroke: #b86e00; stroke-width: 3; } .fuse { fill: #ffffff; stroke: #1d2328; stroke-width: 1.4; } .fuse-q { fill: #f8f0e6; stroke: #b86e00; stroke-width: 2; stroke-dasharray: 5 3; } .strip { fill: #d5e6db; stroke: #3f8f5a; stroke-width: 2.4; } .spin { fill: #ffffff; stroke: #3f8f5a; stroke-width: 1.6; } .dot { fill: #1d2328; } .ln { fill: none; stroke: #1d2328; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; } .run1 { fill: none; stroke: #b86e00; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; } .w { fill: none; stroke-width: 4.5; stroke-linejoin: round; } .tr { fill: none; stroke-width: 4.5; stroke-dasharray: 9 9; stroke-linejoin: round; } .halo-dead { fill: none; stroke: #c62828; stroke-opacity: .2; stroke-width: 15; stroke-linecap: round; stroke-linejoin: round; } .halo-ok { fill: none; stroke: #2e7d32; stroke-opacity: .2; stroke-width: 15; stroke-linecap: round; stroke-linejoin: round; } .c-pink { stroke: #e0679a; } .c-yellow { stroke: #dcb800; } .c-green { stroke: #2f9e55; } .c-brown { stroke: #8b5a2b; } .c-orange { stroke: #f08c1e; } .c-db { stroke: #2a4fb0; } .c-tan { stroke: #c9a77c; } .c-ink { stroke: #1d2328; } .gnd { fill: none; stroke: #1d2328; stroke-width: 1.6; } .cp circle { fill: #1f62d6; stroke: #ffffff; stroke-width: 2.5; } .cp text { fill: #fff; font-family: 'IBM Plex Sans Condensed','Arial Narrow',Arial,sans-serif; font-weight: 700; font-size: 13px; text-anchor: middle; dominant-baseline: central; }</style><rect x="0" y="0" width="760" height="300" fill="#ffffff"/>
+  <rect class="shell" x="36" y="46" width="688" height="210" rx="10"/>
+  <rect class="shell" x="330" y="30" width="100" height="18" rx="4"/>
+  <rect class="shell" x="330" y="254" width="100" height="18" rx="4"/>
+  <text class="ts mid" x="380" y="43">защёлка</text>
+  <line x1="44" y1="151" x2="716" y2="151" stroke="#3f8f5a" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Ряд 1: 1..21 нечётные, справа налево -->
+  <rect class="cav" x="652" y="63" width="56" height="34" rx="4"/><text class="pn" x="680" y="78">1</text><text class="pc" x="680" y="91">A906</text>
+  <rect class="cav-side" x="595" y="65" width="50" height="30" rx="4"/><text class="pn" x="620" y="78">3</text><text class="pc" x="620" y="90">C51</text>
+  <rect class="cav" x="535" y="65" width="50" height="30" rx="4"/><text class="pn" x="560" y="78">5</text><text class="pc" x="560" y="90">F983</text>
+  <rect class="cav" x="475" y="65" width="50" height="30" rx="4"/><text class="pn" x="500" y="78">7</text><text class="pc" x="500" y="90">F985</text>
+  <rect class="cav" x="415" y="65" width="50" height="30" rx="4"/><text class="pn" x="440" y="78">9</text><text class="pc" x="440" y="90">F986</text>
+  <rect class="cav" x="355" y="65" width="50" height="30" rx="4"/><text class="pn" x="380" y="78">11</text><text class="pc" x="380" y="90">A195</text>
+  <rect class="cav-key" x="295" y="65" width="50" height="30" rx="4"/><text class="pn t-dead" x="320" y="78">13</text><text class="pc" x="320" y="90">F923</text>
+  <rect class="cav-side" x="235" y="65" width="50" height="30" rx="4"/><text class="pn" x="260" y="78">15</text><text class="pc" x="260" y="90">F928</text>
+  <rect class="cav-side" x="175" y="65" width="50" height="30" rx="4"/><text class="pn" x="200" y="78">17</text><text class="pc" x="200" y="90">F919</text>
+  <rect class="cav-side" x="115" y="65" width="50" height="30" rx="4"/><text class="pn" x="140" y="78">19</text><text class="pc" x="140" y="90">F921</text>
+  <rect class="cav-key" x="52" y="63" width="56" height="34" rx="4"/><text class="pn t-dead" x="80" y="78">21</text><text class="pc" x="80" y="91">C7 DB</text>
+
+  <!-- Ряд 2: 2..20 чётные -->
+  <rect class="cav-none" x="625" y="107" width="50" height="30" rx="4"/><text class="pn" x="650" y="126">2</text>
+  <rect class="cav-gnd" x="565" y="107" width="50" height="30" rx="4"/><text class="pn" x="590" y="120">4</text><text class="pc" x="590" y="132">Z919</text>
+  <rect class="cav" x="505" y="107" width="50" height="30" rx="4"/><text class="pn" x="530" y="120">6</text><text class="pc" x="530" y="132">P307</text>
+  <rect class="cav-side" x="445" y="107" width="50" height="30" rx="4"/><text class="pn" x="470" y="120">8</text><text class="pc" x="470" y="132">F931</text>
+  <rect class="cav" x="385" y="107" width="50" height="30" rx="4"/><text class="pn" x="410" y="120">10</text><text class="pc" x="410" y="132">T110</text>
+  <rect class="cav-ctl" x="325" y="107" width="50" height="30" rx="4"/><text class="pn t-sus" x="350" y="120">12</text><text class="pc" x="350" y="132">K619</text>
+  <rect class="cav-none" x="265" y="107" width="50" height="30" rx="4"/><text class="pn" x="290" y="126">14</text>
+  <rect class="cav-key" x="205" y="107" width="50" height="30" rx="4"/><text class="pn t-dead" x="230" y="120">16</text><text class="pc" x="230" y="132">Z919</text>
+  <rect class="cav-work" x="145" y="107" width="50" height="30" rx="4"/><text class="pn t-ok" x="170" y="120">18</text><text class="pc" x="170" y="132">W8</text>
+  <rect class="cav-none" x="85" y="107" width="50" height="30" rx="4"/><text class="pn" x="110" y="126">20</text>
+
+  <!-- Ряд 3: 23..41 нечётные -->
+  <rect class="cav" x="625" y="165" width="50" height="30" rx="4"/><text class="pn" x="650" y="178">23</text><text class="pc" x="650" y="190">L111</text>
+  <rect class="cav" x="565" y="165" width="50" height="30" rx="4"/><text class="pn" x="590" y="178">25</text><text class="pc" x="590" y="190">P305</text>
+  <rect class="cav" x="505" y="165" width="50" height="30" rx="4"/><text class="pn" x="530" y="178">27</text><text class="pc" x="530" y="190">L658</text>
+  <rect class="cav" x="445" y="165" width="50" height="30" rx="4"/><text class="pn" x="470" y="178">29</text><text class="pc" x="470" y="190">L657</text>
+  <rect class="cav-work" x="385" y="165" width="50" height="30" rx="4"/><text class="pn t-ok" x="410" y="178">31</text><text class="pc" x="410" y="190">W12</text>
+  <rect class="cav" x="325" y="165" width="50" height="30" rx="4"/><text class="pn" x="350" y="178">33</text><text class="pc" x="350" y="190">L656</text>
+  <rect class="cav-none" x="265" y="165" width="50" height="30" rx="4"/><text class="pn" x="290" y="184">35</text>
+  <rect class="cav-work" x="205" y="165" width="50" height="30" rx="4"/><text class="pn t-ok" x="230" y="178">37</text><text class="pc" x="230" y="190">W2</text>
+  <rect class="cav-gnd" x="145" y="165" width="50" height="30" rx="4"/><text class="pn" x="170" y="178">39</text><text class="pc" x="170" y="190">Z919</text>
+  <rect class="cav" x="85" y="165" width="50" height="30" rx="4"/><text class="pn" x="110" y="178">41</text><text class="pc" x="110" y="190">A194</text>
+
+  <!-- Ряд 4: 22..42 чётные -->
+  <rect class="cav" x="652" y="203" width="56" height="34" rx="4"/><text class="pn" x="680" y="218">22</text><text class="pc" x="680" y="231">A903</text>
+  <rect class="cav" x="595" y="205" width="50" height="30" rx="4"/><text class="pn" x="620" y="218">24</text><text class="pc" x="620" y="230">L76</text>
+  <rect class="cav-none" x="535" y="205" width="50" height="30" rx="4"/><text class="pn" x="560" y="224">26</text>
+  <rect class="cav-none" x="475" y="205" width="50" height="30" rx="4"/><text class="pn" x="500" y="224">28</text>
+  <rect class="cav" x="415" y="205" width="50" height="30" rx="4"/><text class="pn" x="440" y="218">30</text><text class="pc" x="440" y="230">L614</text>
+  <rect class="cav" x="355" y="205" width="50" height="30" rx="4"/><text class="pn" x="380" y="218">32</text><text class="pc" x="380" y="230">A929</text>
+  <rect class="cav" x="295" y="205" width="50" height="30" rx="4"/><text class="pn" x="320" y="218">34</text><text class="pc" x="320" y="230">A140</text>
+  <rect class="cav" x="235" y="205" width="50" height="30" rx="4"/><text class="pn" x="260" y="218">36</text><text class="pc" x="260" y="230">A938</text>
+  <rect class="cav" x="175" y="205" width="50" height="30" rx="4"/><text class="pn" x="200" y="218">38</text><text class="pc" x="200" y="230">A100</text>
+  <rect class="cav-none" x="115" y="205" width="50" height="30" rx="4"/><text class="pn" x="140" y="224">40</text>
+  <rect class="cav-none" x="52" y="203" width="56" height="34" rx="4"/><text class="pn" x="80" y="224">42</text>
+
+  <text class="ts" x="40" y="290">Вид со стороны контактов, как на заводском рисунке GCWD1006545. Углы 1, 21, 22, 42 — по рисунку.</text>
+<ellipse cx="350" cy="122" rx="38" ry="25" fill="none" stroke="#d32323" stroke-width="4"/></svg>

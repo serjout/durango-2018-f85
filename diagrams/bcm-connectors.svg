@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" role="img" aria-label="Блок BCM со стороны разъёмов. Верхний ряд слева направо: C1 чёрный, C2 светло-серый, C3 белый, C4 белый. Средний ряд: слева чёрный C5, справа белый C6. Внизу справа синий C7 торпедо." font-family="Arial,sans-serif"><style>text { font-family: 'IBM Plex Sans Condensed','Arial Narrow',Arial,sans-serif; fill: #1d2328; font-size: 12.5px; } .ts { font-size: 11px; fill: #5d6770; } .tb { font-weight: 700; font-size: 14px; } .tc { font-family: 'IBM Plex Mono',Menlo,monospace; font-size: 11px; } .mid { text-anchor: middle; } .t-ok { fill: #2e7d32; } .t-dead { fill: #c62828; } .t-sus { fill: #b86e00; } .box { fill: #ffffff; stroke: #1d2328; stroke-width: 1.4; } .box-sus { fill: #f6eee0; stroke: #b86e00; stroke-width: 2.6; } .box-ok { fill: #ffffff; stroke: #2e7d32; stroke-width: 2; } .pdc { fill: #f3f4f1; stroke: #5d6770; stroke-width: 1.5; stroke-dasharray: 7 5; } .strip { fill: #d5e6db; stroke: #3f8f5a; stroke-width: 2; } .ln { fill: none; stroke: #1d2328; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; } .w { fill: none; stroke-width: 5; stroke-linejoin: round; } .tr { fill: none; stroke-width: 5; stroke-dasharray: 10 10; stroke-linejoin: round; } .c-brown { stroke: #8b5a2b; } .c-orange { stroke: #f08c1e; } .halo-sus { fill: none; stroke: #b86e00; stroke-opacity: .22; stroke-width: 16; stroke-linecap: round; stroke-linejoin: round; } .halo-ok { fill: none; stroke: #2e7d32; stroke-opacity: .2; stroke-width: 16; stroke-linecap: round; stroke-linejoin: round; } .gnd { fill: none; stroke: #1d2328; stroke-width: 1.6; } .dot { fill: #1d2328; } .cp circle { fill: #1f62d6; stroke: #ffffff; stroke-width: 2.5; } .cp text { fill: #fff; font-family: 'IBM Plex Sans Condensed','Arial Narrow',Arial,sans-serif; font-weight: 700; font-size: 13px; text-anchor: middle; dominant-baseline: central; }</style><rect x="0" y="0" width="1000" height="720" fill="#ffffff"/>
+<rect x="378" y="58" width="62" height="34" rx="6" fill="#ffffff" stroke="#1d2328" stroke-width="1.6"/>
+<rect x="565" y="58" width="62" height="34" rx="6" fill="#ffffff" stroke="#1d2328" stroke-width="1.6"/>
+<rect x="330" y="90" width="340" height="507" rx="8" fill="#f3f4f1" stroke="#1d2328" stroke-width="2.4"/>
+<rect x="362" y="597" width="56" height="26" rx="4" fill="#ffffff" stroke="#1d2328" stroke-width="1.6"/><circle cx="390" cy="609" r="8" fill="none" stroke="#1d2328" stroke-width="2"/>
+<rect x="580" y="597" width="56" height="26" rx="4" fill="#ffffff" stroke="#1d2328" stroke-width="1.6"/><circle cx="608" cy="609" r="8" fill="none" stroke="#1d2328" stroke-width="2"/>
+<rect x="354" y="107" width="57" height="108" rx="5" fill="#25282b" stroke="#1d2328" stroke-width="2"/>
+<rect x="591" y="104" width="57" height="108" rx="5" fill="#efe6cf" stroke="#1d2328" stroke-width="2"/>
+<rect x="426" y="138" width="69" height="67" rx="5" fill="#c4c8cb" stroke="#1d2328" stroke-width="2"/>
+<rect x="502" y="138" width="70" height="67" rx="5" fill="#efe6cf" stroke="#1d2328" stroke-width="2"/>
+<rect x="356" y="313" width="98" height="103" rx="5" fill="#25282b" stroke="#b86e00" stroke-width="6"/>
+<rect x="538" y="313" width="101" height="103" rx="5" fill="#efe6cf" stroke="#1d2328" stroke-width="2"/>
+<rect x="527" y="473" width="61" height="117" rx="5" fill="#2f6fd0" stroke="#1d2328" stroke-width="2"/>
+<text class="" x="382" y="167" text-anchor="middle" style="font-size:20px;font-weight:700;fill:#fff">C1</text>
+<text class="" x="460" y="178" text-anchor="middle" style="font-size:20px;font-weight:700;fill:#1d2328">C2</text>
+<text class="" x="537" y="178" text-anchor="middle" style="font-size:20px;font-weight:700;fill:#1d2328">C3</text>
+<text class="" x="620" y="164" text-anchor="middle" style="font-size:20px;font-weight:700;fill:#1d2328">C4</text>
+<text class="" x="405" y="374" text-anchor="middle" style="font-size:26px;font-weight:700;fill:#fff">C5</text>
+<text class="" x="588" y="374" text-anchor="middle" style="font-size:20px;font-weight:700;fill:#1d2328">C6</text>
+<text class="" x="557" y="538" text-anchor="middle" style="font-size:20px;font-weight:700;fill:#fff">C7</text>
+<line x1="305" y1="160" x2="352" y2="160" stroke="#5d6770" stroke-width="2"/>
+<line x1="695" y1="158" x2="650" y2="158" stroke="#5d6770" stroke-width="2"/>
+<text class="" x="298" y="140" text-anchor="end" style="font-size:25px;font-weight:700">C1 — вверху слева</text>
+<text class="" x="298" y="169" text-anchor="end" style="font-size:22px;font-weight:400">чёрная, маленькая</text>
+<text class="" x="298" y="196" text-anchor="end" style="font-size:22px;font-weight:400">моторный отсек</text>
+<text class="" x="298" y="223" text-anchor="end" style="font-size:22px;font-weight:400">24 контакта</text>
+<text class="" x="702" y="140" text-anchor="start" style="font-size:25px;font-weight:700">C4 — вверху справа</text>
+<text class="" x="702" y="169" text-anchor="start" style="font-size:22px;font-weight:400">белая, маленькая</text>
+<text class="" x="702" y="196" text-anchor="start" style="font-size:22px;font-weight:400">моторный отсек</text>
+<text class="" x="702" y="223" text-anchor="start" style="font-size:22px;font-weight:400">24 контакта</text>
+<line x1="460" y1="40" x2="460" y2="136" stroke="#5d6770" stroke-width="2"/>
+<line x1="537" y1="40" x2="537" y2="136" stroke="#5d6770" stroke-width="2"/>
+<text class="" x="500" y="28" text-anchor="middle" style="font-size:24px;font-weight:700">Питание: C2 левее (светло-серая), C3 правее (белая)</text>
+<line x1="305" y1="364" x2="352" y2="364" stroke="#b86e00" stroke-width="2"/>
+<line x1="695" y1="364" x2="642" y2="364" stroke="#5d6770" stroke-width="2"/>
+<text class="" x="298" y="345" text-anchor="end" style="font-size:25px;font-weight:700;fill:#b86e00">C5 — в середине слева</text>
+<text class="" x="298" y="374" text-anchor="end" style="font-size:22px;font-weight:400">ЧЁРНАЯ, большая</text>
+<text class="" x="298" y="401" text-anchor="end" style="font-size:22px;font-weight:400">кузов, 48 контактов</text>
+<text class="" x="298" y="428" text-anchor="end" style="font-size:22px;font-weight:400">здесь контакт 36 (K619)</text>
+<text class="" x="702" y="345" text-anchor="start" style="font-size:25px;font-weight:700">C6 — в середине справа</text>
+<text class="" x="702" y="374" text-anchor="start" style="font-size:22px;font-weight:400">белая, большая</text>
+<text class="" x="702" y="401" text-anchor="start" style="font-size:22px;font-weight:400">кузов, 48 контактов</text>
+<line x1="695" y1="530" x2="590" y2="530" stroke="#5d6770" stroke-width="2"/>
+<text class="" x="702" y="512" text-anchor="start" style="font-size:25px;font-weight:700">C7 — внизу справа</text>
+<text class="" x="702" y="541" text-anchor="start" style="font-size:22px;font-weight:400">синяя, маленькая</text>
+<text class="" x="702" y="568" text-anchor="start" style="font-size:22px;font-weight:400">торпедо, 24 контакта</text>
+<line x1="305" y1="609" x2="360" y2="609" stroke="#5d6770" stroke-width="2"/>
+<text class="" x="298" y="600" text-anchor="end" style="font-size:25px;font-weight:700">Нижние крепления</text>
+<text class="" x="298" y="629" text-anchor="end" style="font-size:22px;font-weight:400">не трогать</text>
+<line x1="305" y1="74" x2="376" y2="74" stroke="#5d6770" stroke-width="2"/>
+<text class="" x="298" y="66" text-anchor="end" style="font-size:25px;font-weight:700">Верхние зацепы</text>
+<rect x="290" y="677" width="22" height="15" fill="#25282b" stroke="#1d2328"/>
+<text class="" x="320" y="691" text-anchor="start" style="font-size:21px;font-weight:400">чёрная</text>
+<rect x="430" y="677" width="22" height="15" fill="#efe6cf" stroke="#1d2328"/>
+<text class="" x="460" y="691" text-anchor="start" style="font-size:21px;font-weight:400">белая</text>
+<rect x="560" y="677" width="22" height="15" fill="#c4c8cb" stroke="#1d2328"/>
+<text class="" x="590" y="691" text-anchor="start" style="font-size:21px;font-weight:400">светло-серая</text>
+<rect x="760" y="677" width="22" height="15" fill="#2f6fd0" stroke="#1d2328"/>
+<text class="" x="790" y="691" text-anchor="start" style="font-size:21px;font-weight:400">синяя</text>
+<path d="M60 685 H170" stroke="#1d2328" stroke-width="2"/><path d="M60 685 l12 -6 v12 z" fill="#1d2328"/>
+<text class="" x="40" y="664" text-anchor="start" style="font-size:21px;font-weight:400">к носу машины</text>
+</svg>
